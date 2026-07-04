@@ -1,0 +1,58 @@
+:root {
+  /* Fonts */
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  /* Brand Colors */
+  --primary-color: #6c63ff;
+  --primary-glow: rgba(108, 99, 255, 0.4);
+  --secondary-color: #00d9ff;
+  --secondary-glow: rgba(0, 217, 255, 0.4);
+  --accent-color: #ff6b6b;
+  --success-color: #00c48c;
+  --warning-color: #ffb800;
+
+  /* Light Theme Colors (Default) */
+  --bg-color: #f5f7fa;
+  --surface-color: #ffffff;
+  --surface-elevated: #f8fafc;
+  --text-primary: #1a1a2e;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+  --border-color: #e5e7eb;
+  
+  /* Glassmorphism settings */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.08);
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #6c63ff 0%, #00d9ff 100%);
+  --gradient-accent: linear-gradient(135deg, #ff6b6b 0%, #ffb800 100%);
+  --gradient-dark: linear-gradient(135deg, #1a1a2e 0%, #161625 100%);
+  --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0.1) 100%);
+  
+  --sidebar-width: 260px;
+  --navbar-height: 70px;
+  --border-radius-sm: 8px;
+  --border-radius-md: 16px;
+  --border-radius-lg: 24px;
+}
+
+[data-theme="dark"] {
+  /* Dark Theme Colors */
+  --bg-color: #0f0f23;
+  --surface-color: #1a1a2e;
+  --surface-elevated: #232343;
+  --text-primary: #e4e4f0;
+  --text-secondary: #9b9bb4;
+  --text-muted: #6b6b83;
+  --border-color: #2d2d5e;
+
+  /* Glassmorphism settings for Dark mode */
+  --glass-bg: rgba(26, 26, 46, 0.7);
+  --glass-border: rgba(45, 45, 94, 0.4);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  
+  --gradient-glass: linear-gradient(135deg, rgba(26, 26, 46, 0.5) 0%, rgba(26, 26, 46, 0.2) 100%);
+}

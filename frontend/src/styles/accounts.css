@@ -1,0 +1,22 @@
+.text-purple {
+  color: #8f12fd !important;
+}
+
+.timeline-dot {
+  position: relative;
+}
+
+.timeline-dot::before {
+  content: '';
+  position: absolute;
+  left: 18px;
+  top: 38px;
+  bottom: -20px;
+  width: 2px;
+  background-color: var(--border-color);
+  z-index: 1;
+}
+
+.timeline-wrapper div:last-child .timeline-dot::before {
+  display: none;
+}
